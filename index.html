@@ -7,6 +7,7 @@
     <meta name="description" content="A US-based holding company focused on financial data intelligence, fintech architecture, and internal quantitative research.">
     
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <script src="https://cdn.tailwindcss.com"></script>
     
     <script>
@@ -18,7 +19,7 @@
                         brand: {
                             black: '#050505',
                             dark: '#0a0a0a',
-                            gray: '#1f1f1f',
+                            gray: '#111111',
                             gold: '#C5A059',
                             text: '#e5e5e5',
                             muted: '#737373'
@@ -31,6 +32,7 @@
     <style>
         body { background-color: #050505; color: #e5e5e5; }
         .gold-gradient { background: linear-gradient(135deg, #C5A059 0%, #8a6e36 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .card-hover:hover { transform: translateY(-5px); border-color: rgba(197, 160, 89, 0.3); }
     </style>
 </head>
 <body class="antialiased">
@@ -42,7 +44,7 @@
             </div>
             <div class="hidden md:flex gap-8 text-sm font-light text-brand-text">
                 <a href="#vision" class="hover:text-brand-gold transition-colors">Vision</a>
-                <a href="#business-lines" class="hover:text-brand-gold transition-colors">Business Lines</a>
+                <a href="#portfolio" class="hover:text-brand-gold transition-colors">Portfolio</a>
                 <a href="#legal" class="hover:text-brand-gold transition-colors">Legal</a>
             </div>
         </div>
@@ -60,60 +62,67 @@
         </p>
     </section>
 
-    <section id="business-lines" class="py-24 px-6 bg-brand-dark border-t border-white/5">
+    <section id="portfolio" class="py-24 px-6 bg-brand-dark border-t border-white/5">
         <div class="max-w-7xl mx-auto">
-            <h2 class="text-3xl font-bold mb-4 text-white">Our Business Lines</h2>
+            <h2 class="text-3xl font-bold mb-4 text-white">Our Portfolio</h2>
             <p class="text-brand-muted mb-16 max-w-2xl">A diversified ecosystem designed to capture value across the digital financial landscape.</p>
             
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                 
-                <div class="group relative bg-brand-gray border border-white/5 hover:border-brand-gold/30 transition-all duration-500 rounded-lg p-8 overflow-hidden">
+                <div class="group relative bg-brand-gray border border-white/5 card-hover transition-all duration-500 rounded-xl p-8 overflow-hidden">
                     <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
-                        <span class="text-6xl font-bold">01</span>
+                        <i class="fa-solid fa-chart-line text-6xl"></i>
                     </div>
                     <div class="relative z-10">
-                        <div class="w-10 h-10 bg-yellow-600 rounded flex items-center justify-center font-bold text-white mb-6">
-                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+                        <div class="w-12 h-12 bg-yellow-600/20 text-brand-gold border border-brand-gold/20 rounded-lg flex items-center justify-center font-bold mb-6">
+                            <i class="fa-solid fa-chart-simple text-xl"></i>
                         </div>
-                        <h3 class="text-xl font-bold text-white mb-2">Market Intelligence</h3>
-                        <p class="text-brand-gold text-[10px] uppercase tracking-widest mb-4">Arabi Trader Ecosystem</p>
-                        <p class="text-brand-muted text-sm mb-6 leading-relaxed">
-                            Leveraging big data analytics to provide real-time market sentiment, economic metrics, and financial intelligence for the MENA region through our proprietary media platforms.
+                        <h3 class="text-2xl font-bold text-white mb-2">Arabi Trader</h3>
+                        <p class="text-brand-gold text-[10px] uppercase tracking-widest mb-4">Trading Intelligence Ecosystem</p>
+                        <p class="text-brand-muted text-sm mb-8 leading-relaxed h-20">
+                            The premier platform for financial market analysis in the MENA region. Providing real-time data, custom indicators, and advanced trading tools.
                         </p>
-                        <a href="https://arabitrader.org" target="_blank" class="text-xs text-white border-b border-white/20 pb-1 hover:text-brand-gold hover:border-brand-gold transition-colors">Visit Data Portal →</a>
+                        <a href="https://arabitrader.org" target="_blank" class="inline-flex items-center gap-2 text-xs font-bold text-white border border-white/20 px-4 py-2 rounded hover:bg-brand-gold hover:border-brand-gold hover:text-black transition-all">
+                            Visit Platform <i class="fa-solid fa-arrow-right"></i>
+                        </a>
                     </div>
                 </div>
 
-                <div class="group relative bg-brand-gray border border-white/5 hover:border-brand-gold/30 transition-all duration-500 rounded-lg p-8 overflow-hidden">
+                <div class="group relative bg-brand-gray border border-white/5 card-hover transition-all duration-500 rounded-xl p-8 overflow-hidden">
                     <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
-                        <span class="text-6xl font-bold">02</span>
+                        <i class="fa-solid fa-wallet text-6xl"></i>
                     </div>
                     <div class="relative z-10">
-                        <div class="w-10 h-10 border border-white/20 rounded flex items-center justify-center text-white mb-6">
-                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                        <div class="w-12 h-12 bg-blue-900/20 text-blue-400 border border-blue-400/20 rounded-lg flex items-center justify-center mb-6">
+                            <i class="fa-solid fa-shield-halved text-xl"></i>
                         </div>
-                        <h3 class="text-xl font-bold text-white mb-2">Fintech Architecture</h3>
-                        <p class="text-brand-gold text-[10px] uppercase tracking-widest mb-4">Software Solutions</p>
-                        <p class="text-brand-muted text-sm mb-6 leading-relaxed">
-                            Designing secure financial software architectures and API integrations that bridge legacy banking systems with modern digital frameworks.
+                        <h3 class="text-2xl font-bold text-white mb-2">AlarabiPay</h3>
+                        <p class="text-brand-gold text-[10px] uppercase tracking-widest mb-4">Fintech Infrastructure</p>
+                        <p class="text-brand-muted text-sm mb-8 leading-relaxed h-20">
+                            Building the next generation of borderless payment solutions. Secure, fast, and compliant financial technology for the modern digital economy.
                         </p>
+                        <a href="https://alarabipay.com" target="_blank" class="inline-flex items-center gap-2 text-xs font-bold text-white border border-white/20 px-4 py-2 rounded hover:bg-brand-gold hover:border-brand-gold hover:text-black transition-all">
+                            Coming Soon <i class="fa-solid fa-arrow-right"></i>
+                        </a>
                     </div>
                 </div>
 
-                <div class="group relative bg-brand-gray/50 border border-white/5 rounded-lg p-8 overflow-hidden">
+                <div class="group relative bg-brand-gray/50 border border-white/5 rounded-xl p-8 overflow-hidden">
                     <div class="absolute top-0 right-0 p-4 opacity-10">
-                        <span class="text-6xl font-bold">03</span>
+                        <i class="fa-solid fa-flask text-6xl"></i>
                     </div>
                     <div class="relative z-10 opacity-70">
-                        <div class="w-10 h-10 border border-white/10 rounded flex items-center justify-center text-white mb-6">
-                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.384-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" /></svg>
+                        <div class="w-12 h-12 border border-white/10 rounded-lg flex items-center justify-center text-white mb-6">
+                            <i class="fa-solid fa-code text-xl"></i>
                         </div>
                         <h3 class="text-xl font-bold text-white mb-2">Proprietary Labs</h3>
-                        <p class="text-brand-muted text-[10px] uppercase tracking-widest mb-4">Internal Research</p>
-                        <p class="text-brand-muted text-sm mb-6 leading-relaxed">
-                            Conducting internal research, testing, and development of quantitative models and financial technologies using the company’s own capital under strictly non-public programs.
+                        <p class="text-brand-muted text-[10px] uppercase tracking-widest mb-4">Internal R&D</p>
+                        <p class="text-brand-muted text-sm mb-6 leading-relaxed h-20">
+                            Conducting internal quantitative research and developing algorithmic trading models using the company’s own capital.
                         </p>
-                        <span class="px-2 py-1 bg-white/5 border border-white/10 rounded text-[10px] text-brand-muted">Internal Use Only</span>
+                        <span class="px-3 py-1 bg-white/5 border border-white/10 rounded text-[10px] text-brand-muted">
+                            <i class="fa-solid fa-lock mr-1"></i> Internal Use Only
+                        </span>
                     </div>
                 </div>
 
@@ -126,7 +135,7 @@
             <h2 class="text-2xl font-bold text-white mb-8">NADEEM DIGITAL CAPITAL <span class="text-brand-gold font-light">LLC</span></h2>
             
             <div class="flex justify-center gap-8 mb-12">
-                <a href="mailto:info@nadeemcapital.com" class="text-brand-muted hover:text-white transition-colors">info@nadeemcapital.com</a>
+                <a href="mailto:contact@nadeemcapital.com" class="text-brand-muted hover:text-white transition-colors">contact@nadeemcapital.com</a>
                 <span class="text-brand-muted">•</span>
                 <span class="text-brand-muted">Delaware, United States</span>
             </div>
@@ -136,10 +145,10 @@
                     <strong>LEGAL DISCLAIMER:</strong> NADEEM DIGITAL CAPITAL LLC is a holding and technology company. We are NOT a registered investment advisor, broker-dealer, or bank.
                 </p>
                 <p class="mb-4">
-                    <strong>Internal Operations:</strong> Any reference to "capital" or "labs" refers strictly to the company's internal research and proprietary funds. We do not solicit, accept, or manage external funds from the public.
+                    <strong>Subsidiaries:</strong> "Arabi Trader" is a market analysis platform. "AlarabiPay" is a fintech technology project. Banking services for any future fintech products will be provided by regulated banking partners, not by Nadeem Digital Capital LLC directly.
                 </p>
                 <p>
-                    <strong>Technology Services:</strong> Our fintech architecture services are strictly technical (software & design) and do not involve money transmission or payment processing by the company itself.
+                    <strong>Internal Operations:</strong> Any reference to "capital" or "labs" refers strictly to the company's internal research and proprietary funds. We do not solicit, accept, or manage external funds from the public.
                 </p>
                 <p class="mt-4">
                     © 2026 NADEEM DIGITAL CAPITAL LLC. All Rights Reserved.
@@ -150,4 +159,3 @@
 
 </body>
 </html>
-
